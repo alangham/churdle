@@ -138,3 +138,11 @@ Two lists live in `src/utils/words.ts`, both derived from the public-domain **EN
 ## Tech
 
 React + Vite + TypeScript, with CSS Modules for styling. All solver logic runs in the browser — there is no backend. See [CLAUDE.md](CLAUDE.md) for architecture notes.
+
+---
+
+## License
+
+This project is licensed under the **GNU General Public License v3.0 or later** (`GPL-3.0-or-later`). See [LICENSE](LICENSE) for the full text.
+
+The word lists in `src/utils/words.ts` are derived from the public-domain ENABLE dictionary and Peter Norvig's public-domain `count_1w` corpus.
